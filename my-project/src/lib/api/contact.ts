@@ -2,9 +2,9 @@
 
 import { supabase } from "@/lib/supabase";
 
-export async function submitContactForm(formData: { name: string; email: string; message: string }) {
+export async function submitContactForm(formData: { name: string; name_en?: string; email: string; message: string }) {
   try {
-    const { name, email, message } = formData;
+    const { name, name_en, email, message } = formData;
 
     if (!name || !message) {
       return { success: false, error: "이름과 문의 내용은 필수 항목입니다." };
@@ -15,6 +15,7 @@ export async function submitContactForm(formData: { name: string; email: string;
       .insert([
         {
           name,
+          name_en,
           email,
           message,
         },
