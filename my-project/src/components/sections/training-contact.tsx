@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { submitContactForm } from "@/lib/api/contact";
 
 export function TrainingContact() {
-  const [formData, setFormData] = useState({ name: "", email: "", message: "" });
+  const [formData, setFormData] = useState({ name: "", name_en: "", email: "", message: "" });
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState("");
 
@@ -32,7 +32,7 @@ export function TrainingContact() {
 
     if (result.success) {
       setStatus("success");
-      setFormData({ name: "", email: "", message: "" });
+      setFormData({ name: "", name_en: "", email: "", message: "" });
     } else {
       setStatus("error");
       setErrorMessage(result.error || "메일 전송에 실패했습니다.");
@@ -65,6 +65,18 @@ export function TrainingContact() {
               />
             </div>
             <div className="flex flex-col gap-200">
+              <label htmlFor="name_en" className="text-sm font-medium text-text-default">영문 이름</label>
+              <Input 
+                id="name_en"
+                name="name_en"
+                value={formData.name_en}
+                onChange={handleChange}
+                placeholder="영문 이름을 입력하세요 (선택)" 
+                className="h-1200" 
+                disabled={status === "loading" || status === "success"}
+              />
+            </div>
+            <div className="flex flex-col gap-200 md:col-span-2">
               <label htmlFor="email" className="text-sm font-medium text-text-default">이메일</label>
               <Input 
                 id="email"
