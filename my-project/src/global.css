@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic Colors */
+  --color-background-default: var(--background-default);
+  --color-background-secondary: var(--background-secondary);
+  --color-background-tertiary: var(--background-tertiary);
+  --color-background-brand: var(--background-brand);
+  --color-background-brand-hover: var(--background-brand-hover);
+  --color-background-neutral: var(--background-neutral);
+  --color-background-neutral-hover: var(--background-neutral-hover);
+  --color-background-positive: var(--background-positive);
+  --color-background-positive-hover: var(--background-positive-hover);
+  --color-background-warning: var(--background-warning);
+  --color-background-warning-hover: var(--background-warning-hover);
+  --color-background-danger: var(--background-danger);
+  --color-background-danger-hover: var(--background-danger-hover);
+  --color-background-disabled: var(--background-disabled);
+
+  --color-text-default: var(--text-default);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-text-brand: var(--text-brand);
+  --color-text-brand-inverse: var(--text-brand-inverse);
+  --color-text-neutral: var(--text-neutral);
+  --color-text-positive: var(--text-positive);
+  --color-text-warning: var(--text-warning);
+  --color-text-danger: var(--text-danger);
+  --color-text-disabled: var(--text-disabled);
+  --color-text-inverse: var(--text-inverse);
+
+  --color-border-default: var(--border-default);
+  --color-border-secondary: var(--border-secondary);
+  --color-border-tertiary: var(--border-tertiary);
+  --color-border-brand: var(--border-brand);
+  --color-border-neutral: var(--border-neutral);
+  --color-border-positive: var(--border-positive);
+  --color-border-warning: var(--border-warning);
+  --color-border-danger: var(--border-danger);
+
+  /* Spacing */
+  --spacing-100: var(--spacing-100);
+  --spacing-200: var(--spacing-200);
+  --spacing-300: var(--spacing-300);
+  --spacing-400: var(--spacing-400);
+  --spacing-600: var(--spacing-600);
+  --spacing-800: var(--spacing-800);
+  --spacing-1000: var(--spacing-1000);
+  --spacing-1200: var(--spacing-1200);
+  --spacing-1600: var(--spacing-1600);
+  --spacing-2400: var(--spacing-2400);
+  --spacing-4000: var(--spacing-4000);
+
+  /* Radius */
+  --radius-100: var(--radius-100);
+  --radius-200: var(--radius-200);
+  --radius-400: var(--radius-400);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
+}
+
+:root {
+  /* Background Colors */
+  --background-default: #ffffff;
+  --background-secondary: #f5f5f5;
+  --background-tertiary: #d9d9d9;
+  --background-brand: #2c2c2c;
+  --background-brand-hover: #1e1e1e;
+  --background-neutral: #5a5a5a;
+  --background-neutral-hover: #434343;
+  --background-positive: #14ae5c;
+  --background-positive-hover: #009951;
+  --background-warning: #e8b931;
+  --background-warning-hover: #e5a000;
+  --background-danger: #ec221f;
+  --background-danger-hover: #c00f0c;
+  --background-disabled: #d9d9d9;
+
+  /* Text Colors */
+  --text-default: #1e1e1e;
+  --text-secondary: #767676;
+  --text-tertiary: #b3b3b3;
+  --text-brand: #2c2c2c;
+  --text-brand-inverse: #ffffff;
+  --text-neutral: #2c2c2c;
+  --text-positive: #02542d;
+  --text-warning: #522504;
+  --text-danger: #900b09;
+  --text-disabled: #b3b3b3;
+  --text-inverse: #ffffff;
+
+  /* Border Colors */
+  --border-default: #d9d9d9;
+  --border-secondary: #767676;
+  --border-tertiary: #2c2c2c;
+  --border-brand: #2c2c2c;
+  --border-neutral: #2c2c2c;
+  --border-positive: #02542d;
+  --border-warning: #522504;
+  --border-danger: #900b09;
+
+  /* Spacing */
+  --spacing-100: 4px;
+  --spacing-200: 8px;
+  --spacing-300: 12px;
+  --spacing-400: 16px;
+  --spacing-600: 24px;
+  --spacing-800: 32px;
+  --spacing-1000: 40px;
+  --spacing-1200: 48px;
+  --spacing-1600: 64px;
+  --spacing-2400: 96px;
+  --spacing-4000: 160px;
+
+  /* Radius */
+  --radius-100: 4px;
+  --radius-200: 8px;
+  --radius-400: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}
+
+body {
+  background: var(--background-default);
+  color: var(--text-default);
+  font-family: Inter, sans-serif;
+}
